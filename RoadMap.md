@@ -4,5 +4,5 @@ Welcome to the clickhouse_sinker wiki!
 - [ ] data parser and filter[H]
 - [ ] set priority of tasks[L]
 - [ ] round-rollbin sharding
-- [ ] support IPv4/IPv6 Data Type
+- [x] support IPv4/IPv6 Data Type
 - [ ] support Variant Data Type
